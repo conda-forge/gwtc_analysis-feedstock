@@ -1,5 +1,5 @@
 {% set name = "gwtc_analysis" %}
-{% set version = "0.10.0" %}
+{% set version = "0.11.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/gwtc-analysis/gwtc_analysis-{{ version }}.tar.gz
-  sha256: f7599258a7713b9ff1e20b8dbd4564b4f25e1f58d46d4dcf40194a6a5f0d5606
+  sha256: ff26548125fb2b5a93cb2c319f011ce907e9e7eef17629548a3a836a83b04181
 
 build:
   # py>=314: pycbc, pyseobnr and ligo.skymap have no Python 3.14 builds yet
